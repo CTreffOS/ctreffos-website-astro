@@ -69,6 +69,7 @@ const noTreffDates = [
   "2026-10-01T19:00:00",
   "2026-12-24T19:00:00",
   "2026-12-31T19:00:00",
+  "2027-02-18T19:00:00",
 ]
 const excludeDates = noTreffDates.map((string) =>
   parseISO(z.string().datetime({ local: true }).parse(string), {
