@@ -63,14 +63,23 @@ const news = (await getCollection("news")).filter((item) =>
     <h2 id="meetings">Open Chaos</h2>
 
     <p>
-      <a href="/en/participate">New here? Check out our Participate page!</a>
+      New here? Check out our <a href="/en/participate">Participate page</a>!
     </p>
 
-    Every Thursday we meet at <b>19:00</b> in the{" "}
-    <a href={`/en/hackspace#directions`}>
-      AStA of the University of Osnabrück, Alte Münze 12, 49074 Osnabrück</a
-    >{" "}
-    in our Hackspace Rabbithole.
+    <p>
+      Every <b>Thursday</b> we meet at <b>19:00</b> in our Hackspace Rabbithole
+      in the AStA of the University of Osnabrück, Alte Münze 12, 49074 Osnabrück (
+      <a href={`/en/hackspace#directions`}>photos of the entrance and directions</a>
+      ).
+    </p>
+
+    <p class="italic text-yellow-700 dark:text-yellow-400">
+      Public holidays: Open Chaos on 24th and 31st December is cancelled.
+      Please visit us on 22nd December or 7th January 2027 instead.
+      {" "}<a class="italic text-yellow-700 dark:text-yellow-400" href={`/de/about#2026-12-22-open-chaos`}>
+        More information
+      </a>
+    </p>
 
     <Treffs className="mt-4" lang={getLangFromUrl(Astro.url)} />
 
