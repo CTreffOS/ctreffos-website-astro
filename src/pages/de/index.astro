@@ -61,15 +61,28 @@ const news = (await getCollection("news")).filter((item) =>
     <h2 id="treffen">Offener Chaostreff</h2>
 
     <p>
-      <a href="/de/participate"
-        >Du bist neu hier? Schau auf unserer Mitmachen-Seite vorbei!</a>
+      Du bist neu hier? Schau auf unserer{" "}
+      <a href="/de/participate">Mitmachen-Seite</a> vorbei!
     </p>
 
-    Jeden Donnerstag treffen wir uns um <b>19:00</b> Uhr im{" "}
-    <a href={`/de/hackspace#anfahrt`}>
-      AStA der Universität Osnabrück, Alte Münze 12, 49074 Osnabrück</a
-    >{" "}
-    in unserem Hackspace Rabbithole.
+    <p>
+      Jeden <b>Donnerstag</b> treffen wir uns um <b>19:00 Uhr</b> in unserem
+      Hackspace Rabbithole im AStA der Universität Osnabrück, Alte Münze 12,
+      49074 Osnabrück (
+      <a href={`/de/hackspace#anfahrt`}>Fotos vom Eingang und Anreisetipps</a>
+      ).
+    </p>
+
+    <p class="italic text-yellow-700 dark:text-yellow-400">
+      Feiertage: Das offene Chaos am 24.12. und 31.12. fällt aus. Bitte besuche
+      uns stattdessen am 22.12. oder am 07.01.2027.{" "}
+      <a
+        class="italic text-yellow-700 dark:text-yellow-400"
+        href={`/de/about#2026-12-22-open-chaos`}
+      >
+        Mehr Infos
+      </a>
+    </p>
 
     <Treffs className="mt-4" lang={getLangFromUrl(Astro.url)} />
 
