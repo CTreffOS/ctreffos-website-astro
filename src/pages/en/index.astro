@@ -73,14 +73,6 @@ const news = (await getCollection("news")).filter((item) =>
       ).
     </p>
 
-    <p class="italic text-yellow-700 dark:text-yellow-400">
-      Public holidays: Open Chaos on 24th and 31st December is cancelled.
-      Please visit us on 22nd December or 7th January 2027 instead.
-      {" "}<a class="italic text-yellow-700 dark:text-yellow-400" href={`/de/about#2026-12-22-open-chaos`}>
-        More information
-      </a>
-    </p>
-
     <Treffs className="mt-4" lang={getLangFromUrl(Astro.url)} />
 
     <h2 id="events">Events</h2>
